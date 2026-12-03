@@ -10,7 +10,7 @@ after about 1.5 km, or 20 minutes before stops.
 |---|---|
 | ![City Walk overview on iPhone](docs/ios.png) | ![City Walk overview on Android](docs/android.png) |
 
-The [course test release](../../releases/tag/course-test) contains the Android
+The [course test release](https://github.com/ZHerbold/city-walk/releases/tag/course-test) contains the Android
 APK, the iPhone Simulator app, and the iPhone Simulator walkthrough video.
 
 ## Run the tour
@@ -100,6 +100,16 @@ For Android Emulator, use `adb emu geo fix LONGITUDE LATITUDE`. For iPhone
 Simulator, use `xcrun simctl location booted set LATITUDE,LONGITUDE`. Allow
 location and dismiss each arrival sheet before moving to the next stop. Start
 outside the first radius and try a later stop first to verify ordered arrival.
+
+### Verification
+
+Both apps built from a clean clone. The Explore and ordered six-stop GPS UI
+tests passed on an iPhone 17 Simulator running iOS 27.0. The Android debug APK
+installed on a Google Play API 37 emulator. Its arrival unit tests passed, all
+six stops opened in order with injected coordinates, and Explore rendered after
+a cold launch with Wi-Fi and cellular data disabled. The Android permission
+fallback also returned to Explore. Real-world GPS accuracy, battery use, and
+physical-phone frame rate remain unmeasured.
 
 ## Polyfork and sources
 

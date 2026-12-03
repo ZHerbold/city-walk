@@ -64,3 +64,12 @@ The following triangle counts are catalog counts per model instance.
 - **December 3, 2026** — Used the installed Java 25 toolchain with Gradle 9.8.1
   and AGP 9.3.3 for Android. Kept SDK 36, SceneView 4.18.0 and Fused Location
   21.4.0.
+- **December 3, 2026** — Review caught an iOS arrival race during sheet
+  dismissal and an Android dismissal that reset the final viewpoint too early.
+  Fixed both and adjusted Android overview framing and the header at large text.
+- **December 3, 2026** — Both native apps built from a clean clone. The shared
+  GLB and waypoint checks pass, and both packages contain byte-identical copies
+  of those files. iPhone 17 Simulator Explore and six-stop GPS tests passed.
+  The API 37 Android emulator rendered with networking disabled and opened
+  all six stops from injected GPS fixes. Physical field tests, phone frame rate
+  and battery measurements are pending access to a test phone and the route.
