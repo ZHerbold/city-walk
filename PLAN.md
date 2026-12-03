@@ -56,3 +56,11 @@ The following triangle counts are catalog counts per model instance.
   and Lassen & Hennigs to High Street station and Prestige Market. Pedestrian
   routing measured 1,507 m and about 20 minutes for the revised route. The stop
   themes, order, and remaining anchors are the same.
+- **December 3, 2026** — Exported seed 7 with the 4 × 3 grid using Node.
+  Added the subway and corner shop to the generated layout. Retained close-up
+  landmark detail and simplified the surrounding blocks. Baked the kit's
+  colors into an embedded texture for GLTFKit2 and SceneView. The final
+  24,503,948-byte GLB has 316,613 triangles and one mesh primitive.
+- **December 3, 2026** — Used the installed Java 25 toolchain with Gradle 9.8.1
+  and AGP 9.3.3 for Android. Kept SDK 36, SceneView 4.18.0 and Fused Location
+  21.4.0.

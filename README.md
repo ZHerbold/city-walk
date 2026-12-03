@@ -6,6 +6,13 @@ stop. Walk opens the next stop when you arrive within 40 metres of its real
 location. Start at High Street station and finish at the DUMBO waterfront
 after about 1.5 km, or 20 minutes before stops.
 
+| iPhone Simulator | Android Emulator |
+|---|---|
+| ![City Walk overview on iPhone](docs/ios.png) | ![City Walk overview on Android](docs/android.png) |
+
+The [course test release](../../releases/tag/course-test) contains the Android
+APK, the iPhone Simulator app, and the iPhone Simulator walkthrough video.
+
 ## Run the tour
 
 Both apps use the checked-in files under `assets/`. An internet connection is
@@ -14,21 +21,46 @@ and route are bundled and work offline.
 
 ### iOS Simulator
 
-Open the iOS project in Xcode, select the **CityWalk** scheme and an iPhone
-simulator, and choose **Run**. The course submission uses an iPhone Simulator
-build with a screen recording. Apple Developer Program enrollment is unnecessary
-for this build.
+Open `ios/CityWalk.xcodeproj` in Xcode, select the **CityWalk** scheme and an
+iPhone simulator, and choose **Run**. Use an iOS 17 or later simulator.
+The project pins GLTFKit2 0.5.15. The course submission uses an iPhone Simulator
+build with a screen recording, which runs without an Apple Developer team.
+
+To install the packaged Simulator build on an Apple Silicon Mac, unzip
+`CityWalk-iPhone-Simulator.zip`, boot an iPhone Simulator, and run these commands
+from the directory containing the unzipped app.
+
+```sh
+xcrun simctl install booted CityWalk.app
+xcrun simctl launch booted dev.citywalk.tour
+```
+
+If Xcode reports a bad GLTFKit2 archive, download the pinned binary directly,
+check its published checksum and point the build at a temporary package cache.
+
+```sh
+citywalk_cache="$(mktemp -d)"
+mkdir -p "$citywalk_cache/artifacts"
+citywalk_archive="$citywalk_cache/artifacts/https___github_com_warrenm_GLTFKit2_releases_download_0_5_15_GLTFKit2_xcframework_zip"
+curl -fL https://github.com/warrenm/GLTFKit2/releases/download/0.5.15/GLTFKit2.xcframework.zip -o "$citywalk_archive"
+printf '%s  %s\n' 9d0c338282acce4986494aa02a5f1495278f56c60d43f31453fefea6875b4928 "$citywalk_archive" | shasum -a 256 -c &&
+  xcodebuild -project ios/CityWalk.xcodeproj -scheme CityWalk -sdk iphonesimulator -packageCachePath "$citywalk_cache" build
+```
 
 ### Android
 
-Open `android/` in Android Studio and let Gradle sync. Use an emulator system
-image with Google Play services or a compatible Android phone. Run the **app**
+Open `android/` in Android Studio and let Gradle sync. Use SDK 36 and the
+Android Studio Gradle JDK. The pinned toolchain was built with Gradle 9.8.1,
+AGP 9.3.3, and Android Studio's Java 25 runtime. Use an emulator with Google Play
+services or a compatible Android phone running API 26 or higher. Run the **app**
 configuration or build and install the debug APK with the SDK platform tools.
 
 ```sh
 cd android
+export ANDROID_HOME="$HOME/Library/Android/sdk"
+export JAVA_HOME="/Applications/Android Studio.app/Contents/jbr/Contents/Home"
 ./gradlew assembleDebug
-adb install -r app/build/outputs/apk/debug/app-debug.apk
+"$ANDROID_HOME/platform-tools/adb" install -r app/build/outputs/apk/debug/app-debug.apk
 ```
 
 ## Take the tour
@@ -84,10 +116,26 @@ cp .env.example .env
 Put any development-only key in the local `.env` file. The app bundles use the
 generated GLB and contain no Polyfork credentials or runtime service dependency.
 
+Regenerate the city with Node 22.15 or later. Unzip the kit outside the repo and
+pass the directory containing `kit.mjs` to the export script.
+
+```sh
+cd tools
+npm ci
+npm run city -- /path/to/unzipped-nyc-kit
+```
+
+The script builds seed 7 with a 4 × 3 block grid, adds the subway and corner
+shop to the generated neighborhood, and writes `assets/city.glb`. It merges
+static geometry and bakes a color palette into an embedded texture for both
+native renderers. The exported scene has 316,613 triangles and one indexed
+mesh primitive with an embedded palette texture.
+
 The city mesh uses Polyfork’s public low-poly models under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). City Walk composes
 the assets into a seeded neighborhood and modifies the geometry for native
-mobile loading. [Polyfork licensing terms](https://polyfork.dev/licensing)
+mobile loading. [Asset credits](tools/ASSET_CREDITS.md) ·
+[Polyfork licensing terms](https://polyfork.dev/licensing)
 
 Route anchors use [MTA entrance data](https://data.ny.gov/Transportation/MTA-Subway-Entrances-and-Exits-2024/i9wp-a4ja/about_data),
 [NYC GeoSearch](https://geosearch.planninglabs.nyc/), and

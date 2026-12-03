@@ -1,0 +1,459 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0C574002AE086C85C4A997CD /* assets in Resources */ = {isa = PBXBuildFile; fileRef = FA4A6E203AC91FEBE83A0D5D /* assets */; };
+		2E83C89FF341D12751201476 /* CityWalkApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2771F50633809434FF248F28 /* CityWalkApp.swift */; };
+		3BB2A553CFF44AFB80601785 /* TourUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B809E01FF380252526B61A04 /* TourUITests.swift */; };
+		6C8E66168CD7E94ED4BEF6B9 /* CityScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F576F31347AEED7632EF5D7 /* CityScene.swift */; };
+		AD02876A474B41DD8F05BF5A /* Tour.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15EDCC3DAE941A7C10EFE482 /* Tour.swift */; };
+		BFABE9FF9EADE1991DECBB0D /* GLTFKit2 in Frameworks */ = {isa = PBXBuildFile; productRef = 8920781702FC6C493B5E15D9 /* GLTFKit2 */; };
+		EE5BA96D5E9C471EDAA63746 /* ArrivalProgress.swift in Sources */ = {isa = PBXBuildFile; fileRef = 903620051F7784742F49E2E2 /* ArrivalProgress.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A4DD6D8AE9C53A44B5C8932D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DE66A5B56B134EE57A3282CB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 960D8AFFA1A2CF9E59004839;
+			remoteInfo = CityWalk;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0778D857C5C541A21D55415F /* CityWalkUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = CityWalkUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		15EDCC3DAE941A7C10EFE482 /* Tour.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tour.swift; sourceTree = "<group>"; };
+		2771F50633809434FF248F28 /* CityWalkApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CityWalkApp.swift; sourceTree = "<group>"; };
+		336BD40B99B0E7AB523DF7A0 /* CityWalk.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = CityWalk.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4F576F31347AEED7632EF5D7 /* CityScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CityScene.swift; sourceTree = "<group>"; };
+		903620051F7784742F49E2E2 /* ArrivalProgress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArrivalProgress.swift; sourceTree = "<group>"; };
+		B809E01FF380252526B61A04 /* TourUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TourUITests.swift; sourceTree = "<group>"; };
+		FA4A6E203AC91FEBE83A0D5D /* assets */ = {isa = PBXFileReference; lastKnownFileType = folder; name = assets; path = ../assets; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FED96692FE95CAF94A1A5A67 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BFABE9FF9EADE1991DECBB0D /* GLTFKit2 in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1A65E7A6F076A060A9B32B4B /* CityWalk */ = {
+			isa = PBXGroup;
+			children = (
+				903620051F7784742F49E2E2 /* ArrivalProgress.swift */,
+				4F576F31347AEED7632EF5D7 /* CityScene.swift */,
+				2771F50633809434FF248F28 /* CityWalkApp.swift */,
+				15EDCC3DAE941A7C10EFE482 /* Tour.swift */,
+			);
+			path = CityWalk;
+			sourceTree = "<group>";
+		};
+		43F2A7B6703C067CDB2D7F7F /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				B809E01FF380252526B61A04 /* TourUITests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		672E7A7B3AE20B56D9841C04 = {
+			isa = PBXGroup;
+			children = (
+				FA4A6E203AC91FEBE83A0D5D /* assets */,
+				1A65E7A6F076A060A9B32B4B /* CityWalk */,
+				43F2A7B6703C067CDB2D7F7F /* UITests */,
+				92926FB9CE7721C73254535C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		92926FB9CE7721C73254535C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				336BD40B99B0E7AB523DF7A0 /* CityWalk.app */,
+				0778D857C5C541A21D55415F /* CityWalkUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		960D8AFFA1A2CF9E59004839 /* CityWalk */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B4564856946F20D8DCCB6EED /* Build configuration list for PBXNativeTarget "CityWalk" */;
+			buildPhases = (
+				A0D2D5E227427E5E79E18F3B /* Sources */,
+				1998188312C4E0892FBB0A82 /* Resources */,
+				FED96692FE95CAF94A1A5A67 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CityWalk;
+			packageProductDependencies = (
+				8920781702FC6C493B5E15D9 /* GLTFKit2 */,
+			);
+			productName = CityWalk;
+			productReference = 336BD40B99B0E7AB523DF7A0 /* CityWalk.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AF166B31326E7A5F84E5EAAD /* CityWalkUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8FEFBB219DA7E14C686DA917 /* Build configuration list for PBXNativeTarget "CityWalkUITests" */;
+			buildPhases = (
+				6606154E997DAA88425B7E04 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D72221417F90C447E1F1484A /* PBXTargetDependency */,
+			);
+			name = CityWalkUITests;
+			packageProductDependencies = (
+			);
+			productName = CityWalkUITests;
+			productReference = 0778D857C5C541A21D55415F /* CityWalkUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DE66A5B56B134EE57A3282CB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					AF166B31326E7A5F84E5EAAD = {
+						TestTargetID = 960D8AFFA1A2CF9E59004839;
+					};
+				};
+			};
+			buildConfigurationList = 94EB0CE7C0D10EAA275CC0ED /* Build configuration list for PBXProject "CityWalk" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 672E7A7B3AE20B56D9841C04;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				7DD9DF27F56E6D2215763FED /* XCRemoteSwiftPackageReference "GLTFKit2" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 92926FB9CE7721C73254535C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				960D8AFFA1A2CF9E59004839 /* CityWalk */,
+				AF166B31326E7A5F84E5EAAD /* CityWalkUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1998188312C4E0892FBB0A82 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0C574002AE086C85C4A997CD /* assets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6606154E997DAA88425B7E04 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3BB2A553CFF44AFB80601785 /* TourUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A0D2D5E227427E5E79E18F3B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EE5BA96D5E9C471EDAA63746 /* ArrivalProgress.swift in Sources */,
+				6C8E66168CD7E94ED4BEF6B9 /* CityScene.swift in Sources */,
+				2E83C89FF341D12751201476 /* CityWalkApp.swift in Sources */,
+				AD02876A474B41DD8F05BF5A /* Tour.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D72221417F90C447E1F1484A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 960D8AFFA1A2CF9E59004839 /* CityWalk */;
+			targetProxy = A4DD6D8AE9C53A44B5C8932D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0A573C100FA8568F8FC21E94 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "City Walk";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "City Walk uses your location while you walk to open each stop within 40 metres.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.citywalk.tour;
+				PRODUCT_NAME = CityWalk;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		32DC6475BCFEFE4E3FD0157E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		4D53093E78A29225FF6B6E10 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.citywalk.tour.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = CityWalk;
+			};
+			name = Debug;
+		};
+		94568AB0A62DBAEAC8C5A8B4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.citywalk.tour.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = CityWalk;
+			};
+			name = Release;
+		};
+		9D71089C7DA6A67B3ED26F5C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "City Walk";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "City Walk uses your location while you walk to open each stop within 40 metres.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.citywalk.tour;
+				PRODUCT_NAME = CityWalk;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		D4BFD3159246611145CC88B2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8FEFBB219DA7E14C686DA917 /* Build configuration list for PBXNativeTarget "CityWalkUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4D53093E78A29225FF6B6E10 /* Debug */,
+				94568AB0A62DBAEAC8C5A8B4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		94EB0CE7C0D10EAA275CC0ED /* Build configuration list for PBXProject "CityWalk" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D4BFD3159246611145CC88B2 /* Debug */,
+				32DC6475BCFEFE4E3FD0157E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B4564856946F20D8DCCB6EED /* Build configuration list for PBXNativeTarget "CityWalk" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0A573C100FA8568F8FC21E94 /* Debug */,
+				9D71089C7DA6A67B3ED26F5C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		7DD9DF27F56E6D2215763FED /* XCRemoteSwiftPackageReference "GLTFKit2" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/warrenm/GLTFKit2.git";
+			requirement = {
+				kind = exactVersion;
+				version = 0.5.15;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8920781702FC6C493B5E15D9 /* GLTFKit2 */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7DD9DF27F56E6D2215763FED /* XCRemoteSwiftPackageReference "GLTFKit2" */;
+			productName = GLTFKit2;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = DE66A5B56B134EE57A3282CB /* Project object */;
+}

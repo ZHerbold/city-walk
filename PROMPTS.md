@@ -22,12 +22,29 @@ All dates and times use Eastern time. The first two timestamps are approximate.
 
 **Kept / changed:** Kept the native app stacks, all six stops, the shared GLB and data, and the Android APK. The iOS deliverable changed to the approved Simulator build and demo.
 
-## 2026-12-03 · Codex
+## 2026-12-03 00:22 · Codex
 
 **Prompt:** Implement the plan.
 
-**MCP calls:** Polyfork `get_kit`, `who_am_i`.
+**MCP calls:** Polyfork `get_kit`, `who_am_i`, `list_kits`, `get_asset`, and
+`preview_scene`.
 
-**Result:** Started the repo, downloaded the free NYC kit, and checked public NYC coordinates and pedestrian routing.
+**Result:** Initialized Git, exported the NYC kit's seeded city, verified all six
+stop addresses and the 1.5 km routing estimate, and built both native apps.
 
-**Kept / changed:** Initialized the project docs and shared content checks. See the dated plan changelog for implementation decisions.
+**Kept / changed:** Added the native apps, export scripts, documentation, shared
+assets, and tests. Kept the final merged city and the six-stop route. Replaced
+the first two provisional GPS locations to meet the route-length target. See
+the plan changelog for implementation and test details.
+
+## 2026-12-03 00:34 · Codex
+
+**Prompt:** keep going
+
+**MCP calls:** None.
+
+**Result:** Continued the simulator and emulator walkthroughs, review fixes, and
+release packaging.
+
+**Kept / changed:** Retained the verified shared asset export and continued
+testing the native builds.

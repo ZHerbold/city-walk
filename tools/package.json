@@ -1,0 +1,8 @@
+{
+  "name": "city-walk-asset-pipeline",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.15" },
+  "scripts": { "city": "node --max-old-space-size=6144 build-city.mjs" },
+  "dependencies": { "three": "0.187.0" }
+}

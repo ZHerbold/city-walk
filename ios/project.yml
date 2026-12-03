@@ -1,0 +1,47 @@
+name: CityWalk
+options:
+  deploymentTarget:
+    iOS: '17.0'
+packages:
+  GLTFKit2:
+    url: https://github.com/warrenm/GLTFKit2.git
+    exactVersion: 0.5.15
+targets:
+  CityWalk:
+    type: application
+    platform: iOS
+    sources:
+      - CityWalk
+      - path: ../assets
+        type: folder
+        buildPhase: resources
+    dependencies:
+      - package: GLTFKit2
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.citywalk.tour
+        PRODUCT_NAME: CityWalk
+        TARGETED_DEVICE_FAMILY: 1
+        SWIFT_VERSION: 5.0
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: City Walk
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_NSLocationWhenInUseUsageDescription: City Walk uses your location while you walk to open each stop within 40 metres.
+  CityWalkUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    dependencies:
+      - target: CityWalk
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.citywalk.tour.uitests
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  CityWalk:
+    build:
+      targets:
+        CityWalk: all
+    test:
+      targets: [CityWalkUITests]
