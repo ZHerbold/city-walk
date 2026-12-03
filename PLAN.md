@@ -73,3 +73,6 @@ The following triangle counts are catalog counts per model instance.
   The API 37 Android emulator rendered with networking disabled and opened
   all six stops from injected GPS fixes. Physical field tests, phone frame rate
   and battery measurements are pending access to a test phone and the route.
+- **December 3, 2026** — The public iPhone Simulator package uses a Release
+  build from a clean checkout. This removes identifying local paths that were
+  present in the development binary.

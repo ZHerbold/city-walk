@@ -48,3 +48,17 @@ release packaging.
 
 **Kept / changed:** Retained the verified shared asset export and continued
 testing the native builds.
+
+## 2026-12-03 00:51 · Codex
+
+**Prompt:** go for it. No private info in there right?
+
+**MCP calls:** None.
+
+**Result:** Confirmed authorization for the public GitHub hand-in. Checked the
+tracked source and release files for credentials, signed download links, and
+identifying local paths.
+
+**Kept / changed:** Kept the PDF, credentials, and private session material local.
+Rebuilt the Simulator package as a Release build after the scan found a local
+path in the development binary.
