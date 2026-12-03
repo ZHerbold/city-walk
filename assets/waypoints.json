@@ -1,0 +1,152 @@
+[
+  {
+    "id": "subway-plaza",
+    "order": 1,
+    "title": "Subway Plaza",
+    "description": "Start at the High Street subway stairs on Cadman Plaza West. North points toward the Brooklyn Bridge approach and the East River. This walk is about 1.5 kilometres, or 20 minutes on foot before stops. Head west toward Henry Street for Bodega Corner.",
+    "address": "High Street station, Cadman Plaza West, Brooklyn",
+    "scene": {
+      "position": [
+        -74.6,
+        3.7,
+        24
+      ],
+      "lookAt": [
+        -78,
+        1.1,
+        18
+      ]
+    },
+    "geo": {
+      "lat": 40.699405,
+      "lng": -73.991413,
+      "radiusM": 40
+    },
+    "kitPart": "subway-entrance-9ccc8b"
+  },
+  {
+    "id": "bodega-corner",
+    "order": 2,
+    "title": "Bodega Corner",
+    "description": "Prestige Market is a neighborhood deli on Henry Street. A small grocery can serve a morning coffee rush, a midday lunch crowd, and an evening grocery run from the same narrow storefront. Look at how close those daily errands are to the subway and the homes above the shops. Continue north on Henry toward Middagh Street.",
+    "address": "Prestige Market, 60 Henry St, Brooklyn",
+    "scene": {
+      "position": [
+        -127,
+        4.8,
+        25
+      ],
+      "lookAt": [
+        -117,
+        3.2,
+        14
+      ]
+    },
+    "geo": {
+      "lat": 40.699385,
+      "lng": -73.992407,
+      "radiusM": 40
+    },
+    "kitPart": "corner-shop-5aec8c"
+  },
+  {
+    "id": "firehouse",
+    "order": 3,
+    "title": "Firehouse",
+    "description": "Engine 205 and Ladder 118 operate from this brick firehouse designed by John Sliney. City parcel records date the building to 1928. Its crews serve streets in northern Brooklyn Heights, including blocks near Middagh and Henry. Look at the broad apparatus door from the sidewalk, then continue toward Columbia Heights.",
+    "address": "Engine 205 and Ladder 118, 74 Middagh St, Brooklyn",
+    "scene": {
+      "position": [
+        -110.5,
+        4,
+        -6.7
+      ],
+      "lookAt": [
+        -98,
+        2.6,
+        0
+      ]
+    },
+    "geo": {
+      "lat": 40.700119,
+      "lng": -73.992199,
+      "radiusM": 40
+    },
+    "kitPart": "fire-station-e2b756"
+  },
+  {
+    "id": "pocket-park",
+    "order": 4,
+    "title": "Pocket Park",
+    "description": "The Fruit Street Sitting Area gives the neighborhood a little breathing room at the edge of the bluff. Its benches and trees offer a place to sit on a route dominated by narrow streets and building fronts. Take a short rest, then follow Cranberry Street inland toward Willow Street.",
+    "address": "Fruit Street Sitting Area, Columbia Heights at Cranberry St, Brooklyn",
+    "scene": {
+      "position": [
+        -92.8,
+        2.6,
+        -59.2
+      ],
+      "lookAt": [
+        -92.5,
+        1.25,
+        -52.8
+      ]
+    },
+    "geo": {
+      "lat": 40.700088,
+      "lng": -73.995653,
+      "radiusM": 40
+    },
+    "kitPart": "park-bench-dc8b62"
+  },
+  {
+    "id": "brownstone-row",
+    "order": 5,
+    "title": "Brownstone Row",
+    "description": "Compare the rowhouses along Cranberry and Willow. A stoop raises the entrance above sidewalk level. A cornice marks the roofline. Look for the difference between red brickwork and the carved brown sandstone used on nearby facades and trim. From here, head toward Old Fulton Street and the waterfront.",
+    "address": "Cranberry at Willow St, near 19 Cranberry St, Brooklyn",
+    "scene": {
+      "position": [
+        -44,
+        5,
+        -23
+      ],
+      "lookAt": [
+        -48,
+        5,
+        -34
+      ]
+    },
+    "geo": {
+      "lat": 40.700223,
+      "lng": -73.994524,
+      "radiusM": 40
+    },
+    "kitPart": "brownstone-row-house-1b84fd"
+  },
+  {
+    "id": "rooftop-view",
+    "order": 6,
+    "title": "Rooftop View",
+    "description": "You’ve reached the DUMBO waterfront at Empire Stores. The rooftop looks across the East River toward the Manhattan skyline. Look for water towers on the roofs. Elevating stored water gives gravity the pressure to feed the floors below. Open the whole-route view to revisit the six stops, or share the route with someone else.",
+    "address": "Time Out Market, street entrance at 55 Water St, Brooklyn",
+    "scene": {
+      "position": [
+        -61,
+        23,
+        -22
+      ],
+      "lookAt": [
+        -49.6,
+        14.7,
+        -37.85
+      ]
+    },
+    "geo": {
+      "lat": 40.703664,
+      "lng": -73.991649,
+      "radiusM": 40
+    },
+    "kitPart": "rooftop-water-tower-b38362"
+  }
+]
