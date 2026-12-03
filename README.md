@@ -10,8 +10,8 @@ after about 1.5 km, or 20 minutes before stops.
 |---|---|
 | ![City Walk overview on iPhone](docs/ios.png) | ![City Walk overview on Android](docs/android.png) |
 
-The [course test release](https://github.com/ZHerbold/city-walk/releases/tag/course-test) contains the Android
-APK, the iPhone Simulator app, and the iPhone Simulator walkthrough video.
+The local `dist/` folder contains the Android APK, the iPhone Simulator app,
+and the walkthrough video. These are the packages for the course test release.
 
 ## Run the tour
 
